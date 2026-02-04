@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 50px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+h1 {
+  color: #333;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+#aapBtn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+#kareleBtn {
+  background-color: #f44336;
+  color: white;
+  position: relative;
+}
